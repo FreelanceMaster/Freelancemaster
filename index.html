@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Freelance de 0 à 10 000 € — E-Book Premium</title>
+<meta name="description" content="Le guide opérationnel pour trouver vos premiers clients, fixer vos tarifs et atteindre 10 000 € de revenus mensuels en freelance.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ── RESET & VARS ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --gold: #C9A84C;
+  --gold-light: #E8CC80;
+  --gold-dim: rgba(201,168,76,0.15);
+  --gold-border: rgba(201,168,76,0.22);
+  --dark: #0D0C09;
+  --s1: #161410;
+  --s2: #1E1B14;
+  --s3: #27231A;
+  --text: #F0EBE0;
+  --muted: #9A9080;
+  --muted2: #6A6258;
+  --radius: 8px;
+  --radius-lg: 14px;
+  --max: 960px;
+}
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--dark);
+  color: var(--text);
+  min-height: 100vh;
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; text-decoration: none; }
+button { font-family: 'DM Sans', sans-serif; cursor: pointer; }
+input, textarea { font-family: 'DM Sans', sans-serif; }
+img { max-width: 100%; display: block; }
+
+/* ── PAGES ── */
+.page { display: none; animation: fadeIn 0.3s ease; }
+.page.active { display: block; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+
+/* ── NAV ── */
+nav {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(13,12,9,0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 0.5px solid var(--gold-border);
+  padding: 0 40px;
+  height: 64px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.nav-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 15px; font-weight: 700;
+  color: var(--gold); letter-spacing: 0.06em;
+  cursor: pointer;
+}
+.nav-links { display: flex; align-items: center; gap: 32px; }
+.nav-link {
+  font-size: 13px; color: var(--muted); font-weight: 500;
+  letter-spacing: 0.02em; cursor: pointer; transition: color 0.2s;
+}
+.nav-link:hover, .nav-link.active { color: var(--text); }
+.nav-cta {
+  background: var(--gold); color: var(--dark);
+  font-size: 13px; font-weight: 700;
+  padding: 9px 20px; border-radius: 4px; border: none;
+  letter-spacing: 0.04em; transition: opacity 0.2s;
+}
+.nav-cta:hover { opacity: 0.88; }
+
+/* ── UTILS ── */
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 40px; }
+.section-label {
+  font-size: 11px; color: var(--gold); font-weight: 600;
+  letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 10px;
+}
+.divider { border: none; border-top: 0.5px solid var(--gold-border); margin: 0; }
+.badge {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: var(--gold-dim); border: 0.5px solid var(--gold-border);
+  border-radius: 20px; padding: 5px 14px;
+  font-size: 12px; color: var(--gold); letter-spacing: 0.04em;
+}
+.result-tag {
+  display: inline-block;
+  background: var(--gold-dim); color: var(--gold);
+  font-size: 11px; font-weight: 600; padding: 3px 10px;
+  border-radius: 20px; margin-bottom: 10px; letter-spacing: 0.03em;
+}
+.btn-primary {
+  display: block; width: 100%;
+  background: var(--gold); color: var(--dark);
+  font-size: 15px; font-weight: 700;
+  padding: 16px 24px; border-radius: 6px; border: none;
+  text-align: center; letter-spacing: 0.02em;
+  transition: opacity 0.2s, transform 0.15s;
+  cursor: pointer;
+}
+.btn-primary:hover { opacity: 0.9; transform: translateY(-1px); }
+.btn-ghost {
+  display: block; width: 100%;
+  background: transparent; color: var(--muted);
+  font-size: 13px; font-weight: 500;
+  padding: 11px 24px; border-radius: 6px;
+  border: 0.5px solid var(--gold-border);
+  text-align: center; cursor: pointer;
+  transition: border-color 0.2s, color 0.2s;
+}
+.btn-ghost:hover { border-color: rgba(201,168,76,0.5); color: var(--text); }
+.trust-row { display: flex; gap: 18px; margin-top: 14px; flex-wrap: wrap; }
+.trust-item { display: flex; align-items: center; gap: 7px; font-size: 12px; color: var(--muted); }
+.trust-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--gold); flex-shrink: 0; }
+h1 { font-family: 'Playfair Display', serif; font-weight: 900; line-height: 1.12; }
+h2 { font-family: 'Playfair Display', serif; font-weight: 700; line-height: 1.2; }
+h3 { font-family: 'Playfair Display', serif; font-weight: 700; }
+
+/* ── FOOTER ── */
+footer {
+  background: var(--s1);
+  border-top: 0.5px solid var(--gold-border);
+  padding: 56px 40px 32px;
+  margin-top: 0;
+}
+.footer-inner {
+  max-width: var(--max); margin: 0 auto;
+  display: grid; grid-template-columns: 1.6fr 1fr 1fr;
+  gap: 48px; margin-bottom: 40px;
+}
+.footer-brand-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 16px; color: var(--gold); margin-bottom: 10px;
+}
+.footer-brand-desc { font-size: 13px; color: var(--muted); line-height: 1.6; max-width: 240px; }
+.footer-col-title { font-size: 11px; color: var(--gold); font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 16px; }
+.footer-links { display: flex; flex-direction: column; gap: 10px; }
+.footer-link { font-size: 13px; color: var(--muted); cursor: pointer; transition: color 0.2s; }
+.footer-link:hover { color: var(--text); }
+.footer-bottom {
+  max-width: var(--max); margin: 0 auto;
+  border-top: 0.5px solid var(--gold-border);
+  padding-top: 24px;
+  display: flex; justify-content: space-between; align-items: center;
+  font-size: 12px; color: var(--muted2);
+}
+.footer-socials { display: flex; gap: 14px; }
+.social-btn {
+  width: 32px; height: 32px; border-radius: 50%;
+  background: var(--s2); border: 0.5px solid var(--gold-border);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 13px; color: var(--muted); cursor: pointer;
+  transition: border-color 0.2s, color 0.2s;
+}
+.social-btn:hover { border-color: var(--gold); color: var(--gold); }
+
+/* ══════════════════════════════════════════
+   PAGE: ACCUEIL
+══════════════════════════════════════════ */
+.hero {
+  padding: 80px 40px 72px;
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 64px; align-items: center;
+  max-width: var(--max); margin: 0 auto;
+}
+.hero h1 { font-size: 46px; margin-bottom: 6px; }
+.hero h1 .gold { color: var(--gold); }
+.hero-sub { font-size: 16px; color: var(--muted); line-height: 1.7; margin: 20px 0 28px; }
+.hero-promise {
+  background: var(--s1); border: 0.5px solid var(--gold-border);
+  border-radius: var(--radius); padding: 18px 20px; margin-bottom: 28px;
+}
+.hero-promise-title { font-size: 11px; color: var(--gold); font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 12px; }
+.hero-promise ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.hero-promise li { font-size: 14px; color: var(--muted); display: flex; align-items: flex-start; gap: 10px; }
+.hero-promise li::before { content: '→'; color: var(--gold); font-size: 12px; flex-shrink: 0; margin-top: 2px; }
+.book-card {
+  background: var(--s1); border: 0.5px solid var(--gold-border);
+  border-radius: var(--radius-lg); padding: 44px 32px;
+  display: flex; flex-direction: column; align-items: center;
+  justify-content: center; min-height: 360px;
+  position: relative; overflow: hidden;
+}
+.book-card::before {
+  content: ''; position: absolute;
+  top: -60px; right: -60px;
+  width: 200px; height: 200px; border-radius: 50%;
+  background: rgba(201,168,76,0.05);
+}
+.book-card::after {
+  content: ''; position: absolute;
+  bottom: -40px; left: -40px;
+  width: 140px; height: 140px; border-radius: 50%;
+  background: rgba(201,168,76,0.04);
+}
+.book-emoji { font-size: 72px; margin-bottom: 20px; }
+.book-title-card { font-family: 'Playfair Display', serif; font-size: 20px; color: var(--gold); text-align: center; margin-bottom: 6px; }
+.book-subtitle-card { font-size: 13px; color: var(--muted); text-align: center; margin-bottom: 28px; }
+.book-rating { text-align: center; }
+.book-stars { color: var(--gold); letter-spacing: 3px; font-size: 16px; margin-bottom: 4px; }
+.book-rating-num { font-size: 28px; font-weight: 700; color: var(--text); font-family: 'Playfair Display', serif; }
+.book-rating-sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+.stats-section { padding: 0 0 60px; }
+.stats-grid {
+  display: grid; grid-template-columns: repeat(3,1fr); gap: 20px;
+}
+.stat-card {
+  background: var(--s1); border: 0.5px solid var(--gold-border);
+  border-radius: var(--radius); padding: 28px 24px; text-align: center;
+}
+.stat-num { font-family: 'Playfair Display', serif; font-size: 38px; color: var(--gold); font-weight: 700; line-height: 1; }
+.stat-label { font-size: 13px; color: var(--muted); margin-top: 6px; }
+
+.why-section { padding: 60px 0; }
+.why-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; }
+.why-card {
+  background: var(--s1); border: 0.5px solid var(--gold-border);
+  border-radius: var(--radius-lg); padding: 28px 24px;
+}
+.why-icon { font-size: 28px; margin-bottom: 14px; }
+.why-title { font-family: 'Playfair Display', serif; font-size: 17px; margin-bottom: 8px; }
+.why-desc { font-size: 14px; color: var(--muted); line-height: 1.65; }
+
+.testimonials-section { padding: 60px 0; }
+.testi-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
+.testi-card {
+  background: var(--s1); border: 0.5px solid var(--gold-border);
+  border-radius: var(--radius-lg); padding: 24px 20px;
+}
+.testi-stars { color: var(--gold); font-size: 13px; letter-spacing: 2px; margin-bottom: 10px; }
+.testi-text { font-size: 14px; color: var(--muted); line-height: 1.65; margin-bottom: 16px; }
+.testi-author { display: flex; align-items: center; gap: 10px; }
+.testi-avatar {
+  width: 38px; height: 38px; border-radius: 50%;
+  background: var(--s2); border: 0.5px solid var(--gold-border);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 13px; font-weight: 600; color: var(--gold); flex-shrink: 0;
+}
+.testi-name { font-size: 13px; font-weight: 500; }
+.testi-job { font-size: 12px; color: var(--muted); }
+
+.newsletter-section { padding: 60px 0; }
+.newsletter-box {
+  background: var(--s1); border: 0.5px solid var(--gold-border);
+  border-radius: var(--radius-lg); padding: 48px 40px;
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 48px; align-items: center;
+}
+.newsletter-box h2 { font-size: 28px; margin-bottom: 10px; }
+.newsletter-box p { font-size: 14px; color: var(--muted); line-height: 1.65; }
+.newsletter-form { display: flex; flex-direction: column; gap: 12px; }
+.input-field {
+  background: var(--s2); border: 0.5px solid var(--gold-border);
+  border-radius: var(--radius); padding: 13px 16px;
+  font-size: 14px; color: var(--text);
+  outline: none; transition: border-color 0.2s;
+}
+.input-field::placeholder { color: var(--muted2); }
+.input-field:focus { border-color: rgba(201,168,76,0.5); }
+.rgpd-note { font-size: 11px; color: var(--muted2); }
+
+.cta-band { padding: 60px 0 80px; }
+.cta-box {
+  background: var(--s1); border: 0.5px solid var(--gold-border);
+  border-radius: var(--radius-lg); padding: 60px 48px; text-align: center;
+}
+.cta-box h2 { font-size: 34px; margin-bottom: 14px; }
+.cta-box p { font-size: 16px; color: var(--muted); max-width: 480px; margin: 0 auto 36px; line-height: 1.65; }
+.price-block { margin-bottom: 28px; }
+.price-was { font-size: 15px; color: var(--muted); text-decoration: line-through; margin-bottom: 4px; }
+.price-now { font-family: 'Playfair Display', serif; font-size: 52px; font-weight: 900; color: var(--gold); line-height: 1; }
+.price-note { font-size: 13px; color: var(--muted); margin-top: 6px; }
+.cta-btn-wide {
+  display: inline-block;
+  background: var(--gold); color: var(--dark);
+  font-size: 16px; font-weight: 700;
+  padding: 18px 52px; border-radius: 6px; border: none;
+  letter-spacing: 0.02em; cursor: pointer;
+  transition: opacity 0.2s, transform 0.15s; margin-bottom: 14px;
+}
+.cta-btn-wide:hover { opacity: 0.9; transform: translateY(-1px); }
+.cta-sub { font-size: 12px; color: var(--muted); }
+
+/* ══════════════════════════════════════════
+   PAGE: LIVRE
+══════════════════════════════════════════ */
+.livre-hero { padding: 72px 40px 56px; max-width: var(--max); margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
+.livre-hero h1 { font-size: 40px; margin-bottom: 14px; }
+.livre-hero .gold { color: var(--gold); }
+.livre-hero-desc { font-size: 16px; color: var(--muted); line-height: 1.7; margin-bottom: 28px; }
+.livre-meta { display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 28px; }
+.livre-meta-item { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted); }
+.livre-meta-item span { color: var(--text); font-weight: 500; }
+.livre-buy-card {
+  background: var(--s1); border: 0.5px solid var(--gold-border);
+  border-radius: var(--radius-lg); padding: 32px 28px;
+  position: sticky; top: 80px;
+}
+.livre-buy-card .price-now { font-size: 40px; margin-bottom: 4px; }
+.livre-buy-card .price-was { margin-bottom: 12px; }
+.livre-buy-card .btn-primary { margin-bottom: 12px; }
+.livre-includes { margin-top: 20px; display: flex; flex-direction: column; gap: 9px; border-top: 0.5px solid var(--gold-border); padding-top: 18px; }
+.livre-include { display: flex; align-items: center; gap: 9px; font-size: 13px; color: var(--muted); }
+.livre-include::before { content: '✓'; color: var(--gold); font-weight: 700; }
+
+.chapters-section { padding: 60px 0; }
+.chapters-list { display: flex; flex-direction: column; gap: 3px; }
+.chapter-row {
+  display: grid; grid-template-columns: 52px 1fr auto;
+  align-items: center; gap: 20px;
+  padding: 18px 20px; border-radius: var(--radius);
+  background: var(--s1); border: 0.5px solid transparent;
+  transition: border-color 0.2s;
+}
+.chapter-row:hover { border-color: var(--gold-border); }
+.ch-num { font-family: 'Playfair Display', serif; font-size: 24px; color: var(--gold); opacity: 0.45; text-align: center; }
+.ch-body .ch-title { font-size: 15px; font-weight: 500; margin-bottom: 3px; }
+.ch-body .ch-desc { font-size: 13px; color: var(--muted); }
+.ch-pages { font-size: 12px; color: var(--muted2); white-space: nowrap; }
+.ch-locked { opacity: 0.42; }
+
+.extract-section { padding: 60px 0; }
+.extract-box {
+  background: var(--s1); border: 0.5px solid var(--gold-border);
+  border-radius: var(--radius-lg); padding: 40px;
+  position: relative; overflow: hidden;
+}
+.extract-box::after {
+  content: '';
+  position: absolute; bottom: 0; left: 0; right: 0;
+  height: 80px;
+  background: linear-gradient(to bottom, transparent, var(--s1));
+}
+.extract-label { font-size: 11px; color: var(--gold); font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 16px; }
+.extract-text { font-size: 15px; color: var(--muted); line-height: 1.8; }
+.extract-text strong { color: var(--text); font-weight: 600; }
+
+.garantie-section { padding: 60px 0; }
+.garantie-card {
+  background: var(--s1); border: 0.5px solid var(--gold-border);
+  border-radius: var(--radius-lg); padding: 40px;
+  display: grid; grid-template-columns: auto 1fr;
+  gap: 32px; align-items: center;
+}
+.garantie-icon {
+  width: 68px; height: 68px; border-radius: 50%;
+  background: var(--gold-dim); border: 0.5px solid var(--gold-border);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 30px; flex-shrink: 0;
+}
+.garantie-card h3 { font-size: 22px; margin-bottom: 10px; }
+.garantie-card p { font-size: 14px; color: var(--muted); line-height: 1.7; }
+
+/* ══════════════════════════════════════════
+   PAGE: CONTACT
+══════════════════════════════════════════ */
+.contact-page { padding: 72px 40px 80px; max-width: 720px; margin: 0 auto; }
+.contact-page h1 { font-size: 40px; margin-bottom: 12px; }
+.contact-page .intro { font-size: 16px; color: var(--muted); margin-bottom: 48px; line-height: 1.65; }
+.contact-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 40px; align-items: start; }
+.contact-info { display: flex; flex-direction: column; gap: 20px; }
+.contact-info-card {
+  background: var(--s1); border: 0.5px solid var(--gold-border);
+  border-radius: var(--radius-lg); padding: 24px 20px;
+}
+.contact-info-icon { font-size: 24px; margin-bottom: 10px; }
+.contact-info-title { font-size: 13px; color: var(--gold); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 6px; }
+.contact-info-value { font-size: 14px; color: var(--muted); }
+.contact-form { display: flex; flex-direction: column; gap: 14px; }
+.form-label { font-size: 12px; color: var(--muted); font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; margin-bottom: 6px; }
+.form-group { display: flex; flex-direction: column; }
+textarea.input-field { resize: vertical; min-height: 130px; }
+.form-success {
+  background: rgba(201,168,76,0.08); border: 0.5px solid var(--gold-border);
+  border-radius: var(--radius); padding: 16px 20px;
+  font-size: 14px; color: var(--gold); display: none;
+}
+.faq-section { padding: 60px 0 80px; }
+.faq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.faq-item {
+  background: var(--s1); border: 0.5px solid var(--gold-border);
+  border-radius: var(--radius-lg); padding: 24px 20px;
+}
+.faq-q { font-size: 14px; font-weight: 600; margin-bottom: 8px; }
+.faq-a { font-size: 13px; color: var(--muted); line-height: 1.65; }
+
+/* ══════════════════════════════════════════
+   PAGE: PANIER
+══════════════════════════════════════════ */
+.panier-page { padding: 60px 40px 80px; max-width: 800px; margin: 0 auto; }
+.panier-page h1 { font-size: 36px; margin-bottom: 40px; }
+.panier-layout { display: grid; grid-template-columns: 1fr 340px; gap: 28px; align-items: start; }
+.panier-item {
+  background: var(--s1); border: 0.5px solid var(--gold-border);
+  border-radius: var(--radius-lg); padding: 24px;
+  display: grid; grid-template-columns: 64px 1fr auto;
+  gap: 20px; align-items: center; margin-bottom: 16px;
+}
+.panier-item-thumb {
+  width: 64px; height: 80px; background: var(--s2);
+  border: 0.5px solid var(--gold-border); border-radius: 4px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 28px;
+}
+.panier-item-name { font-size: 15px; font-weight: 600; margin-bottom: 4px; }
+.panier-item-desc { font-size: 13px; color: var(--muted); }
+.panier-item-price { font-family: 'Playfair Display', serif; font-size: 22px; color: var(--gold); font-weight: 700; }
+.panier-newsletter {
+  background: var(--s1); border: 0.5px solid var(--gold-border);
+  border-radius: var(--radius); padding: 18px 20px;
+  display: flex; align-items: flex-start; gap: 12px; margin-bottom: 16px;
+}
+.panier-newsletter label { font-size: 13px; color: var(--muted); cursor: pointer; }
+.panier-newsletter input[type="checkbox"] { margin-top: 3px; accent-color: var(--gold); cursor: pointer; }
+.recap-card {
+  background: var(--s1); border: 0.5px solid var(--gold-border);
+  border-radius: var(--radius-lg); padding: 28px 24px;
+  position: sticky; top: 80px;
+}
+.recap-title { font-size: 13px; color: var(--gold); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 20px; }
+.recap-row { display: flex; justify-content: space-between; align-items: center; font-size: 14px; color: var(--muted); margin-bottom: 12px; }
+.recap-row.total { font-size: 18px; color: var(--text); font-weight: 600; border-top: 0.5px solid var(--gold-border); padding-top: 14px; margin-top: 4px; }
+.recap-row.total .recap-price { font-family: 'Playfair Display', serif; font-size: 24px; color: var(--gold); }
+.secure-badges { display: flex; flex-direction: column; gap: 7px; margin-top: 16px; }
+.secure-badge { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); }
+.secure-badge::before { content: '🔒'; font-size: 14px; }
+.back-link { font-size: 13px; color: var(--muted); cursor: pointer; display: inline-flex; align-items: center; gap: 6px; margin-bottom: 28px; transition: color 0.2s; }
+.back-link:hover { color: var(--text); }
+
+/* ══════════════════════════════════════════
+   PAGE: AUTH
+══════════════════════════════════════════ */
+.auth-page { min-height: 80vh; display: flex; align-items: center; justify-content: center; padding: 60px 40px; }
+.auth-card {
+  background: var(--s1); border: 0.5px solid var(--gold-border);
+  border-radius: var(--radius-lg); padding: 48px 44px;
+  width: 100%; max-width: 420px;
+}
+.auth-logo { font-family: 'Playfair Display', serif; font-size: 14px; color: var(--gold); letter-spacing: 0.06em; text-align: center; margin-bottom: 32px; }
+.auth-tabs { display: flex; gap: 0; margin-bottom: 32px; border: 0.5px solid var(--gold-border); border-radius: var(--radius); overflow: hidden; }
+.auth-tab {
+  flex: 1; padding: 11px 0; text-align: center;
+  font-size: 13px; font-weight: 500; cursor: pointer;
+  background: transparent; border: none; color: var(--muted);
+  transition: background 0.2s, color 0.2s;
+}
+.auth-tab.active { background: var(--gold-dim); color: var(--gold); }
+.auth-form { display: flex; flex-direction: column; gap: 14px; }
+.auth-divider { display: flex; align-items: center; gap: 12px; margin: 4px 0; }
+.auth-divider::before, .auth-divider::after { content: ''; flex: 1; border-top: 0.5px solid var(--gold-border); }
+.auth-divider span { font-size: 12px; color: var(--muted2); }
+.btn-google {
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  width: 100%; padding: 13px 20px; border-radius: 6px;
+  background: transparent; border: 0.5px solid var(--gold-border);
+  font-size: 14px; font-weight: 500; color: var(--text); cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+}
+.btn-google:hover { border-color: rgba(201,168,76,0.5); background: var(--gold-dim); }
+.rgpd-check { display: flex; align-items: flex-start; gap: 10px; font-size: 12px; color: var(--muted); }
+.rgpd-check input { margin-top: 3px; accent-color: var(--gold); }
+</style>
+</head>
+<body>
+
+<!-- ══ NAVIGATION ══ -->
+<nav>
+  <div class="nav-logo" onclick="navigate('accueil')">Freelance 0 → 10K</div>
+  <div class="nav-links">
+    <span class="nav-link" id="nl-accueil" onclick="navigate('accueil')">Accueil</span>
+    <span class="nav-link" id="nl-livre" onclick="navigate('livre')">L'E-Book</span>
+    <span class="nav-link" id="nl-contact" onclick="navigate('contact')">Contact</span>
+    <button class="nav-cta" onclick="navigate('panier')">Acheter — 15,99 €</button>
+  </div>
+</nav>
+
+<!-- ══════════════════════════════════════
+     PAGE: ACCUEIL
+══════════════════════════════════════ -->
+<div class="page active" id="page-accueil">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div>
+      <div class="badge" style="margin-bottom:24px">★ Best-seller · 847 lecteurs ce mois</div>
+      <h1>De 0 à <span class="gold">10 000 €</span>/mois<br>en freelance</h1>
+      <p class="hero-sub">Le guide opérationnel pour trouver vos premiers clients, fixer vos tarifs et atteindre 10 000 € de revenus mensuels — même sans réseau, même sans expérience préalable.</p>
+      <div class="hero-promise">
+        <div class="hero-promise-title">Ce que vous saurez faire à la fin</div>
+        <ul>
+          <li>Trouver 3 clients payants en moins de 30 jours</li>
+          <li>Fixer des tarifs qui reflètent votre vraie valeur</li>
+          <li>Automatiser votre prospection pour travailler moins</li>
+          <li>Passer de mission unique à revenu récurrent mensuel</li>
+        </ul>
+      </div>
+      <button class="btn-primary" onclick="navigate('panier')">Télécharger l'e-book — 15,99 €</button>
+      <button class="btn-ghost" style="margin-top:10px" onclick="navigate('livre')">Voir les chapitres →</button>
+      <div class="trust-row">
+        <div class="trust-item"><div class="trust-dot"></div>Paiement sécurisé</div>
+        <div class="trust-item"><div class="trust-dot"></div>Accès immédiat</div>
+        <div class="trust-item"><div class="trust-dot"></div>Garantie 30 jours</div>
+      </div>
+    </div>
+    <div>
+      <div class="book-card">
+        <div class="book-emoji">📘</div>
+        <div class="book-title-card">Freelance de 0 à 10 000 €</div>
+        <div class="book-subtitle-card">Guide complet · 187 pages · 12 chapitres</div>
+        <div class="book-rating">
+          <div class="book-stars">★★★★★</div>
+          <div class="book-rating-num">4,8 / 5</div>
+          <div class="book-rating-sub">Note moyenne · 214 avis vérifiés</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- STATS -->
+  <div class="wrap" style="padding-top:56px;padding-bottom:56px">
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-num">847</div>
+        <div class="stat-label">Lecteurs ce mois-ci</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">4,8★</div>
+        <div class="stat-label">Sur 214 avis vérifiés</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">78 %</div>
+        <div class="stat-label">Trouvent leur 1er client en &lt; 30 jours</div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- POURQUOI -->
+  <div class="wrap" style="padding-top:64px;padding-bottom:60px">
+    <div class="section-label">Pourquoi cet e-book ?</div>
+    <h2 style="font-size:30px;margin-bottom:36px">Trois raisons de ne pas passer à côté</h2>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">🎯</div>
+        <div class="why-title">100 % opérationnel</div>
+        <div class="why-desc">Pas de théorie abstraite. Chaque chapitre se termine par un plan d'action avec des étapes concrètes à appliquer le jour même.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">📊</div>
+        <div class="why-title">Testé sur 500+ freelances</div>
+        <div class="why-desc">Les méthodes de ce guide ont été validées auprès de 500 freelances sur 3 ans. Ce qui fonctionne a été gardé. Le reste a été coupé.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🛡</div>
+        <div class="why-title">Garantie 30 jours</div>
+        <div class="why-desc">Appliquez le chapitre 3 pendant 30 jours. Si vous n'avez pas eu un seul entretien client, nous vous remboursons intégralement.</div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- TÉMOIGNAGES -->
+  <div class="wrap" style="padding-top:64px;padding-bottom:60px">
+    <div class="section-label">Témoignages</div>
+    <h2 style="font-size:30px;margin-bottom:36px">Résultats concrets de lecteurs</h2>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="result-tag">Premier client en 18 jours</div>
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-text">J'avais démissionné sans filet. Le chapitre 3 m'a donné un plan d'action précis — j'ai signé ma première mission à 1 800 € après 18 jours.</div>
+        <div class="testi-author">
+          <div class="testi-avatar">ML</div>
+          <div>
+            <div class="testi-name">Marie L.</div>
+            <div class="testi-job">Ancienne RH → Freelance RH</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="result-tag">TJM +60 % en 2 mois</div>
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-text">Je facturais 350 €/jour depuis 3 ans sans oser augmenter. Après avoir appliqué la méthode tarifaire, je suis passé à 560 €. Mes clients ont dit oui.</div>
+        <div class="testi-author">
+          <div class="testi-avatar">TR</div>
+          <div>
+            <div class="testi-name">Thomas R.</div>
+            <div class="testi-job">Consultant data, Paris</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="result-tag">8 500 € au 3ème mois</div>
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-text">Je suis étudiante en M2. J'ai lancé mon activité de copywriting en parallèle. Au 3ème mois j'ai généré 8 500 €. Je ne pensais pas que c'était possible.</div>
+        <div class="testi-author">
+          <div class="testi-avatar">SK</div>
+          <div>
+            <div class="testi-name">Sarah K.</div>
+            <div class="testi-job">Étudiante M2 → Copywriter freelance</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- NEWSLETTER -->
+  <div class="wrap" style="padding-top:64px;padding-bottom:60px">
+    <div class="newsletter-box">
+      <div>
+        <div class="section-label">Newsletter</div>
+        <h2>Des conseils exclusifs chaque semaine</h2>
+        <p style="margin-top:10px">Stratégies de prospection, scripts d'appel, études de cas de freelances. Directement dans votre boîte mail, gratuitement.</p>
+      </div>
+      <div>
+        <div class="newsletter-form">
+          <input class="input-field" type="email" placeholder="votre@email.fr">
+          <button class="btn-primary" onclick="showNewsletterConfirm(this)">S'inscrire gratuitement</button>
+          <div class="rgpd-note">Conformément au RGPD, vous pouvez vous désinscrire à tout moment. Aucun spam.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA FINAL -->
+  <div class="wrap" style="padding-bottom:80px">
+    <div class="cta-box">
+      <div class="section-label" style="margin-bottom:14px">Rejoindre 847 freelances ce mois</div>
+      <h2>Commencez votre premier mois freelance dès aujourd'hui</h2>
+      <p>187 pages. 12 chapitres. Des scripts, des templates, des méthodes éprouvées. Tout ce dont vous avez besoin pour passer de 0 à 10 000 €/mois.</p>
+      <div class="price-block">
+        <div class="price-was">Valeur estimée : 97 €</div>
+        <div class="price-now">15,99 €</div>
+        <div class="price-note">Accès immédiat · PDF + EPUB · Mises à jour incluses</div>
+      </div>
+      <button class="cta-btn-wide" onclick="navigate('panier')">Télécharger maintenant</button>
+      <div class="cta-sub">Paiement sécurisé · Garantie 30 jours · Remboursement sans questions</div>
+    </div>
+  </div>
+
+</div><!-- /page-accueil -->
+
+<!-- ══════════════════════════════════════
+     PAGE: LIVRE
+══════════════════════════════════════ -->
+<div class="page" id="page-livre">
+
+  <div class="livre-hero">
+    <div>
+      <div class="badge" style="margin-bottom:24px">📘 187 pages · 12 chapitres</div>
+      <h1>Le guide complet pour passer de <span class="gold">0 à 10 000 €</span>/mois</h1>
+      <p class="livre-hero-desc">Un programme en 12 chapitres qui couvre tout le cycle freelance : trouver sa niche, construire son offre, prospecter, fixer ses tarifs, fidéliser et scaler. Rien n'est laissé au hasard.</p>
+      <div class="livre-meta">
+        <div class="livre-meta-item">📄 <span>187 pages</span></div>
+        <div class="livre-meta-item">📚 <span>12 chapitres</span></div>
+        <div class="livre-meta-item">⚡ <span>Accès immédiat</span></div>
+        <div class="livre-meta-item">♾ <span>Mises à jour à vie</span></div>
+      </div>
+    </div>
+    <div>
+      <div class="livre-buy-card">
+        <div class="price-was">Valeur estimée : 97 €</div>
+        <div class="price-now">15,99 €</div>
+        <button class="btn-primary" onclick="navigate('panier')" style="margin-top:16px">Télécharger maintenant</button>
+        <button class="btn-ghost" style="margin-top:10px" onclick="navigate('panier')">Ajouter au panier</button>
+        <div class="livre-includes">
+          <div class="livre-include">PDF + EPUB inclus</div>
+          <div class="livre-include">Accès immédiat après paiement</div>
+          <div class="livre-include">Mises à jour gratuites à vie</div>
+          <div class="livre-include">Garantie satisfait ou remboursé 30 jours</div>
+          <div class="livre-include">Support par email sous 24h</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- CHAPITRES -->
+  <div class="wrap" style="padding-top:64px;padding-bottom:60px">
+    <div class="section-label">Le programme</div>
+    <h2 style="font-size:30px;margin-bottom:36px">Ce que contient l'e-book</h2>
+    <div class="chapters-list">
+      <div class="chapter-row">
+        <div class="ch-num">01</div>
+        <div class="ch-body">
+          <div class="ch-title">Le mindset du freelance qui réussit</div>
+          <div class="ch-desc">Comment reprogrammer vos croyances limitantes autour de l'argent et de la vente.</div>
+        </div>
+        <div class="ch-pages">15 p.</div>
+      </div>
+      <div class="chapter-row">
+        <div class="ch-num">02</div>
+        <div class="ch-body">
+          <div class="ch-title">Choisir sa niche pour facturer 3× plus</div>
+          <div class="ch-desc">Comment identifier le croisement entre vos compétences et ce que le marché paie cher.</div>
+        </div>
+        <div class="ch-pages">18 p.</div>
+      </div>
+      <div class="chapter-row">
+        <div class="ch-num">03</div>
+        <div class="ch-body">
+          <div class="ch-title">Construire une offre irrésistible</div>
+          <div class="ch-desc">La structure exacte d'une offre qui se vend sans avoir à convaincre ou à relancer.</div>
+        </div>
+        <div class="ch-pages">22 p.</div>
+      </div>
+      <div class="chapter-row">
+        <div class="ch-num">04</div>
+        <div class="ch-body">
+          <div class="ch-title">Trouver ses 3 premiers clients en 30 jours</div>
+          <div class="ch-desc">Scripts de prospection LinkedIn et email testés sur 500+ freelances. Copier-coller et adapter.</div>
+        </div>
+        <div class="ch-pages">28 p.</div>
+      </div>
+      <div class="chapter-row">
+        <div class="ch-num">05</div>
+        <div class="ch-body">
+          <div class="ch-title">Vendre sans vendre : l'appel découverte</div>
+          <div class="ch-desc">La structure des 45 minutes qui transforme un prospect froid en client enthousiaste.</div>
+        </div>
+        <div class="ch-pages">19 p.</div>
+      </div>
+      <div class="chapter-row">
+        <div class="ch-num">06</div>
+        <div class="ch-body">
+          <div class="ch-title">Fixer ses tarifs sans peur</div>
+          <div class="ch-desc">La méthode de calcul pour ne plus jamais se sous-vendre ni perdre un client sur le prix.</div>
+        </div>
+        <div class="ch-pages">16 p.</div>
+      </div>
+      <div class="chapter-row">
+        <div class="ch-num">07</div>
+        <div class="ch-body">
+          <div class="ch-title">Livrer, fidéliser, faire grossir le compte</div>
+          <div class="ch-desc">Comment transformer une mission ponctuelle en contrat récurrent de 6 à 12 mois.</div>
+        </div>
+        <div class="ch-pages">17 p.</div>
+      </div>
+      <div class="chapter-row">
+        <div class="ch-num">08</div>
+        <div class="ch-body">
+          <div class="ch-title">Passer à 10 000 €/mois en récurrent</div>
+          <div class="ch-desc">Retainer, upsell, referral : les 3 leviers pour scaler sans travailler plus d'heures.</div>
+        </div>
+        <div class="ch-pages">24 p.</div>
+      </div>
+      <div class="chapter-row ch-locked">
+        <div class="ch-num">···</div>
+        <div class="ch-body">
+          <div class="ch-title">+ 4 chapitres bonus</div>
+          <div class="ch-desc">Administration, contrats, gestion du temps, santé mentale du freelance. Inclus dans l'e-book.</div>
+        </div>
+        <div class="ch-pages">~68 p.</div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- EXTRAIT -->
+  <div class="wrap" style="padding-top:64px;padding-bottom:60px">
+    <div class="section-label">Extrait gratuit</div>
+    <h2 style="font-size:30px;margin-bottom:24px">Un aperçu du chapitre 4</h2>
+    <div class="extract-box">
+      <div class="extract-label">Extrait — Chapitre 4 : Trouver ses 3 premiers clients</div>
+      <div class="extract-text">
+        <p style="margin-bottom:14px">La plupart des freelances cherchent leurs clients au mauvais endroit. Ils créent un profil Malt ou Upwork, attendent, et s'étonnent de ne recevoir aucune réponse. <strong>La plateforme n'est pas votre problème. Votre approche l'est.</strong></p>
+        <p style="margin-bottom:14px">La vérité, c'est que vos 3 premiers clients ne viendront pas de votre visibilité en ligne. Ils viendront de <strong>conversations directes</strong>. Des gens qui vous connaissent déjà — ou qui vous connaissent à un degré de séparation.</p>
+        <p>Voici le script exact que j'ai utilisé et que 200+ lecteurs ont copié pour signer leur première mission en moins de 30 jours. Pas d'email froid. Pas de pitch. Juste une conversation honnête sur un problème que vous savez résoudre...</p>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:24px">
+      <button class="cta-btn-wide" style="display:inline-block;padding:16px 40px" onclick="navigate('panier')">Lire la suite — 15,99 €</button>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- GARANTIE -->
+  <div class="wrap" style="padding-top:64px;padding-bottom:80px">
+    <div class="garantie-card">
+      <div class="garantie-icon">🛡</div>
+      <div>
+        <h3>Garantie satisfait ou remboursé 30 jours</h3>
+        <p>Appliquez les méthodes du chapitre 4 pendant 30 jours. Si vous n'avez pas eu un seul entretien client malgré une prospection régulière, contactez-nous et nous vous remboursons intégralement — sans poser de questions. Nous croyons dans ce que nous vendons.</p>
+      </div>
+    </div>
+  </div>
+
+</div><!-- /page-livre -->
+
+<!-- ══════════════════════════════════════
+     PAGE: CONTACT
+══════════════════════════════════════ -->
+<div class="page" id="page-contact">
+  <div class="contact-page">
+    <h1>Contactez-nous</h1>
+    <p class="intro">Une question sur l'e-book, un problème de paiement ou d'accès ? Notre équipe vous répond sous 24h, du lundi au vendredi.</p>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-info-card">
+          <div class="contact-info-icon">✉️</div>
+          <div class="contact-info-title">Email</div>
+          <div class="contact-info-value">contact@lartdusucces.fr</div>
+        </div>
+        <div class="contact-info-card">
+          <div class="contact-info-icon">⏱</div>
+          <div class="contact-info-title">Délai de réponse</div>
+          <div class="contact-info-value">Sous 24h, du lundi au vendredi</div>
+        </div>
+        <div class="contact-info-card">
+          <div class="contact-info-icon">🔒</div>
+          <div class="contact-info-title">Remboursements</div>
+          <div class="contact-info-value">Garantie 30 jours, sans condition. Mentionnez "Remboursement" dans votre message.</div>
+        </div>
+      </div>
+
+      <div>
+        <div id="contact-form-wrap">
+          <div class="contact-form">
+            <div class="form-group">
+              <div class="form-label">Nom complet</div>
+              <input class="input-field" type="text" placeholder="Jean Dupont">
+            </div>
+            <div class="form-group">
+              <div class="form-label">Email</div>
+              <input class="input-field" type="email" placeholder="jean@email.fr">
+            </div>
+            <div class="form-group">
+              <div class="form-label">Sujet</div>
+              <input class="input-field" type="text" placeholder="Question sur le chapitre 3...">
+            </div>
+            <div class="form-group">
+              <div class="form-label">Message</div>
+              <textarea class="input-field" placeholder="Décrivez votre question ou problème..."></textarea>
+            </div>
+            <button class="btn-primary" onclick="submitContact()">Envoyer le message</button>
+          </div>
+          <div class="form-success" id="contact-success">
+            ✓ Votre message a bien été envoyé. Nous vous répondrons sous 24h.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- FAQ -->
+  <div class="wrap" style="padding-top:60px;padding-bottom:80px">
+    <div class="section-label">FAQ</div>
+    <h2 style="font-size:28px;margin-bottom:32px">Questions fréquentes</h2>
+    <div class="faq-grid">
+      <div class="faq-item">
+        <div class="faq-q">Comment accède-t-on à l'e-book après l'achat ?</div>
+        <div class="faq-a">Immédiatement après le paiement, vous recevez un email avec le lien de téléchargement. Vous pouvez aussi y accéder depuis votre espace personnel.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">L'e-book est-il adapté aux débutants complets ?</div>
+        <div class="faq-a">Oui. Les 3 premiers chapitres partent de zéro. Vous n'avez pas besoin d'expérience préalable en freelance ni de réseau existant.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Dans quel format est l'e-book ?</div>
+        <div class="faq-a">PDF et EPUB. Vous pouvez le lire sur ordinateur, tablette ou liseuse. Les deux formats sont inclus dans votre achat.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">La garantie 30 jours est-elle vraiment sans condition ?</div>
+        <div class="faq-a">Oui. Envoyez un email à contact@lartdusucces.fr avec "Remboursement" en objet. Nous procédons au remboursement sous 48h, sans question.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Les méthodes fonctionnent pour quel type de freelance ?</div>
+        <div class="faq-a">Développeur, designer, rédacteur, consultant, coach, photographe... Les méthodes de prospection et de tarification s'appliquent à toutes les prestations de service.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Y a-t-il des mises à jour ?</div>
+        <div class="faq-a">Oui. Vous recevez gratuitement toutes les mises à jour futures de l'e-book. Le marché du freelance évolue — le guide aussi.</div>
+      </div>
+    </div>
+  </div>
+
+</div><!-- /page-contact -->
+
+<!-- ══════════════════════════════════════
+     PAGE: PANIER
+══════════════════════════════════════ -->
+<div class="page" id="page-panier">
+  <div class="panier-page">
+    <span class="back-link" onclick="navigate('accueil')">← Continuer mes achats</span>
+    <h1>Mon panier</h1>
+
+    <div class="panier-layout">
+      <div>
+        <div class="panier-item">
+          <div class="panier-item-thumb">📘</div>
+          <div>
+            <div class="panier-item-name">Freelance de 0 à 10 000 €</div>
+            <div class="panier-item-desc">Guide interactif premium · 187 pages · PDF + EPUB · Accès à vie</div>
+            <div style="margin-top:8px;font-size:12px;color:var(--muted2)">Qté : 1</div>
+          </div>
+          <div class="panier-item-price">15,99 €</div>
+        </div>
+
+        <div class="panier-newsletter">
+          <input type="checkbox" id="nl-check">
+          <label for="nl-check">Je veux recevoir la newsletter : conseils exclusifs, nouveaux contenus et offres spéciales. Désinscription à tout moment. Conformément au RGPD.</label>
+        </div>
+
+        <div style="background:var(--s1);border:0.5px solid var(--gold-border);border-radius:var(--radius-lg);padding:20px 24px;margin-bottom:16px">
+          <div style="font-size:12px;color:var(--gold);font-weight:600;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:12px">Code promo</div>
+          <div style="display:flex;gap:10px">
+            <input class="input-field" type="text" placeholder="FREELANCE2026" style="flex:1">
+            <button class="btn-ghost" style="width:auto;padding:0 18px;white-space:nowrap">Appliquer</button>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="recap-card">
+          <div class="recap-title">Récapitulatif</div>
+          <div class="recap-row"><span>Sous-total</span><span>15,99 €</span></div>
+          <div class="recap-row"><span>TVA</span><span>Incluse</span></div>
+          <div class="recap-row total"><span>Total</span><span class="recap-price">15,99 €</span></div>
+          <button class="btn-primary" style="margin-top:20px" onclick="navigate('auth')">Valider ma commande →</button>
+          <div class="secure-badges" style="margin-top:16px">
+            <div class="secure-badge" style="font-size:12px;color:var(--muted);display:flex;align-items:center;gap:8px">Paiement 100 % sécurisé</div>
+            <div class="secure-badge" style="font-size:12px;color:var(--muted);display:flex;align-items:center;gap:8px">Accès instantané après paiement</div>
+            <div class="secure-badge" style="font-size:12px;color:var(--muted);display:flex;align-items:center;gap:8px">Garantie satisfait ou remboursé 30 jours</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><!-- /page-panier -->
+
+<!-- ══════════════════════════════════════
+     PAGE: AUTH
+══════════════════════════════════════ -->
+<div class="page" id="page-auth">
+  <div class="auth-page">
+    <div class="auth-card">
+      <div class="auth-logo">Freelance 0 → 10K</div>
+      <div class="auth-tabs">
+        <button class="auth-tab active" id="tab-register" onclick="switchTab('register')">Créer un compte</button>
+        <button class="auth-tab" id="tab-login" onclick="switchTab('login')">Se connecter</button>
+      </div>
+
+      <div id="form-register" class="auth-form">
+        <div>
+          <div class="form-label">Nom complet</div>
+          <input class="input-field" type="text" placeholder="Jean Dupont" style="width:100%;margin-top:6px">
+        </div>
+        <div>
+          <div class="form-label">Email</div>
+          <input class="input-field" type="email" placeholder="jean@email.fr" style="width:100%;margin-top:6px">
+        </div>
+        <div>
+          <div class="form-label">Mot de passe</div>
+          <input class="input-field" type="password" placeholder="••••••••" style="width:100%;margin-top:6px">
+        </div>
+        <div class="rgpd-check">
+          <input type="checkbox" id="rgpd">
+          <label for="rgpd">J'accepte de recevoir la newsletter. Conformément au RGPD, je peux me désinscrire à tout moment.</label>
+        </div>
+        <button class="btn-primary">Créer mon compte</button>
+        <div class="auth-divider"><span>ou</span></div>
+        <button class="btn-google">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+          Continuer avec Google
+        </button>
+      </div>
+
+      <div id="form-login" class="auth-form" style="display:none">
+        <div>
+          <div class="form-label">Email</div>
+          <input class="input-field" type="email" placeholder="jean@email.fr" style="width:100%;margin-top:6px">
+        </div>
+        <div>
+          <div class="form-label">Mot de passe</div>
+          <input class="input-field" type="password" placeholder="••••••••" style="width:100%;margin-top:6px">
+        </div>
+        <button class="btn-primary">Se connecter</button>
+        <div class="auth-divider"><span>ou</span></div>
+        <button class="btn-google">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+          Continuer avec Google
+        </button>
+        <div style="text-align:center;font-size:12px;color:var(--muted);margin-top:4px;cursor:pointer">Mot de passe oublié ?</div>
+      </div>
+
+    </div>
+  </div>
+</div><!-- /page-auth -->
+
+<!-- ══ FOOTER ══ -->
+<footer id="main-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand-name">Freelance 0 → 10K</div>
+      <div class="footer-brand-desc">Un guide opérationnel pour lancer et développer votre activité freelance. Méthodes éprouvées, résultats garantis.</div>
+    </div>
+    <div>
+      <div class="footer-col-title">Navigation</div>
+      <div class="footer-links">
+        <span class="footer-link" onclick="navigate('accueil')">Accueil</span>
+        <span class="footer-link" onclick="navigate('livre')">L'E-Book</span>
+        <span class="footer-link" onclick="navigate('contact')">Contact</span>
+        <span class="footer-link" onclick="navigate('auth')">Mon compte</span>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Contact</div>
+      <div class="footer-links">
+        <span class="footer-link">contact@lartdusucces.fr</span>
+        <span class="footer-link" onclick="navigate('contact')">Formulaire de contact</span>
+        <span class="footer-link" onclick="navigate('contact')">FAQ</span>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Freelance de 0 à 10 000 €. Tous droits réservés.</span>
+    <div class="footer-socials">
+      <div class="social-btn">𝕏</div>
+      <div class="social-btn">in</div>
+      <div class="social-btn">ig</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+function navigate(page) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('active'));
+  const el = document.getElementById('page-' + page);
+  if (el) { el.classList.add('active'); window.scrollTo(0, 0); }
+  const nl = document.getElementById('nl-' + page);
+  if (nl) nl.classList.add('active');
+}
+
+function switchTab(tab) {
+  document.getElementById('form-register').style.display = tab === 'register' ? 'flex' : 'none';
+  document.getElementById('form-login').style.display = tab === 'login' ? 'flex' : 'none';
+  document.getElementById('tab-register').classList.toggle('active', tab === 'register');
+  document.getElementById('tab-login').classList.toggle('active', tab === 'login');
+}
+
+function submitContact() {
+  document.getElementById('contact-success').style.display = 'block';
+  document.querySelectorAll('#contact-form-wrap .contact-form > *').forEach(el => el.style.opacity = '0.3');
+}
+
+function showNewsletterConfirm(btn) {
+  btn.textContent = '✓ Inscription confirmée !';
+  btn.style.opacity = '0.7';
+  btn.disabled = true;
+}
+
+// Init nav active state
+document.getElementById('nl-accueil').classList.add('active');
+</script>
+
+</body>
+</html>
