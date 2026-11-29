@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0d0d0e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="Stock">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAIAAAB7GkOtAAAJhklEQVR4Xu3dUU7baBSAURjxGvbBEthMFsdmWALbGVV9aBXSmSaxE/t+5zwXK869fz4sKng+HF6fAOj5p3fLAPwgAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQ9RK976TPj7fkfXOx9+PXxV/DDj0fDq87fNlcwOc+V1OC2QRgMh/9LEIGpvIzgLF8+rMUuzSVAMzkxLIsGzWSAAzkrLIGezWPAEzjlLIe2zWMAIzifLI2OzaJAMzhZHIfNm0MARjCmeSe7NsMAgAQJQAT+HaM+7N1AwgAQJQAAEQJwO55EudR7N7eCQBAlL8HUDTmlztu5DtQ7yc75QkgZ8ynFYuzGzUCABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQ9RK9b0Z4P36NuA94DE8AAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECkPP58Za7Z/6O3ah5qd0wT0/OOfCDJwCAKAHYvffj1+7vgX2ye3snAABRAgAQJQATeBLn/mzdAAIAECUAQ/h2jHuybzMIwBzOJPdh08YQgFGcTNZmxyYRgGmcT9Zju4YRgIGcUtZgr+YRgJmcVZZlo0YSgLGcWJZil6Z6Phxep94bP/kdv1zNR/9sAhCiBPwln/sRAgAQ5WcAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUS/R+z7n8+PNu7E778evx75ma7NHD1+bjXg+HF438lIexQGe4c5H2trMcOe12Zp0AJzhee5wnq3NPHdYm23q/gzAMR5p7bGufX0eIjvWaACy8y5Yb7jrXZmHaw63GIDmpFPWGPEa12RTgiPOBSA446ZlB73s1dis2qBbAahNN26pcS91HXYhNe5QAFJz5afbh377FdidztArAehMlBO3jP6Wr2XXIqOvBACAE4kARGLOn1y3ANd9FWMUFiARAAC+EwCAqPkBKDzH8b8uXYNL/z0jjV+D+QEA4Cx/D+CMTf1qwI18D7Kp92SR/+C/uE29RdbmrI28LdvhCeDUpo4xf7K1MW3t9XCWMZ0QAIAoAQCIEgCAKAEAiBIAgCgBAIgSAIAoAQCIEgCAKAEAiBIAgCgBAIgSAIAoAQCIEgCAKAEAiBIAgCgBAIgSAIAoAQCIEgCAKAEAiBIAgCgBAIgSAIAoAQCIEgCAKAEAiBIAgCgBAIgSAIAoAQCIEgCAqJfofe/H+/FrPy+WrbA2/A1PAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAKc+P96iu7ArWxvT1l4PZxnTiReL8p0t4QrWht3xBAAQNT8A78ev6Gz5zaVrcOm/Z6TxazA/AACcJQAAUYkAjH+O479dtwDXfRVjFBYgEQAAvqsEoBBzzrpl9Ld8LbsWGX0lAE9PlYnyu9uP8e1XYHc6Qw8FQANqljrGS12HXUiNuxUADehY9hgvezU2qzboXAA0oGCNY7zGNdmU4IiLAdCA2dY7xutdmYdrDjcaAA2Yau1jvPb1eYjsWJ8Ph9eHvOPb4Zc4znDnM2xtZrjz2myNAPziSO/Rww+wtdmjh6/NRggAQFT3ZwAAcQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAEPUvGhcBzV67oAUAAAAASUVORK5CYII=">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAIAAAB7GkOtAAAJhklEQVR4Xu3dUU7baBSAURjxGvbBEthMFsdmWALbGVV9aBXSmSaxE/t+5zwXK869fz4sKng+HF6fAOj5p3fLAPwgAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQ9RK976TPj7fkfXOx9+PXxV/DDj0fDq87fNlcwOc+V1OC2QRgMh/9LEIGpvIzgLF8+rMUuzSVAMzkxLIsGzWSAAzkrLIGezWPAEzjlLIe2zWMAIzifLI2OzaJAMzhZHIfNm0MARjCmeSe7NsMAgAQJQAT+HaM+7N1AwgAQJQAAEQJwO55EudR7N7eCQBAlL8HUDTmlztu5DtQ7yc75QkgZ8ynFYuzGzUCABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQ9RK9b0Z4P36NuA94DE8AAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECkPP58Za7Z/6O3ah5qd0wT0/OOfCDJwCAKAHYvffj1+7vgX2ye3snAABRAgAQJQATeBLn/mzdAAIAECUAQ/h2jHuybzMIwBzOJPdh08YQgFGcTNZmxyYRgGmcT9Zju4YRgIGcUtZgr+YRgJmcVZZlo0YSgLGcWJZil6Z6Phxep94bP/kdv1zNR/9sAhCiBPwln/sRAgAQ5WcAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUS/R+z7n8+PNu7E778evx75ma7NHD1+bjXg+HF438lIexQGe4c5H2trMcOe12Zp0AJzhee5wnq3NPHdYm23q/gzAMR5p7bGufX0eIjvWaACy8y5Yb7jrXZmHaw63GIDmpFPWGPEa12RTgiPOBSA446ZlB73s1dis2qBbAahNN26pcS91HXYhNe5QAFJz5afbh377FdidztArAehMlBO3jP6Wr2XXIqOvBACAE4kARGLOn1y3ANd9FWMUFiARAAC+EwCAqPkBKDzH8b8uXYNL/z0jjV+D+QEA4Cx/D+CMTf1qwI18D7Kp92SR/+C/uE29RdbmrI28LdvhCeDUpo4xf7K1MW3t9XCWMZ0QAIAoAQCIEgCAKAEAiBIAgCgBAIgSAIAoAQCIEgCAKAEAiBIAgCgBAIgSAIAoAQCIEgCAKAEAiBIAgCgBAIgSAIAoAQCIEgCAKAEAiBIAgCgBAIgSAIAoAQCIEgCAKAEAiBIAgCgBAIgSAIAoAQCIEgCAqJfofe/H+/FrPy+WrbA2/A1PAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAKc+P96iu7ArWxvT1l4PZxnTiReL8p0t4QrWht3xBAAQNT8A78ev6Gz5zaVrcOm/Z6TxazA/AACcJQAAUYkAjH+O479dtwDXfRVjFBYgEQAAvqsEoBBzzrpl9Ld8LbsWGX0lAE9PlYnyu9uP8e1XYHc6Qw8FQANqljrGS12HXUiNuxUADehY9hgvezU2qzboXAA0oGCNY7zGNdmU4IiLAdCA2dY7xutdmYdrDjcaAA2Yau1jvPb1eYjsWJ8Ph9eHvOPb4Zc4znDnM2xtZrjz2myNAPziSO/Rww+wtdmjh6/NRggAQFT3ZwAAcQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAECUAAFECABAlAABRAgAQJQAAUQIAEPUvGhcBzV67oAUAAAAASUVORK5CYII=">
+<title>Stock Magasin</title>
+<style>
+:root{--bg:#0d0d0e;--card:#18181a;--line:#2b2b2f;--txt:#f4f2ec;--mut:#9a9aa0;--gold:#d4af37;--red:#b3202a;--ora:#e08a1e;--grn:#2f9e5b}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{background:var(--bg);color:var(--txt);font:16px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;padding-bottom:calc(100px + env(safe-area-inset-bottom))}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;touch-action:manipulation}
+button:disabled{opacity:.3;cursor:default}
+header{position:sticky;top:0;z-index:5;background:var(--bg);padding:calc(12px + env(safe-area-inset-top)) 14px 10px;border-bottom:1px solid var(--line)}
+.wrap{max-width:640px;margin:0 auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+h1{font-size:20px;letter-spacing:.14em;color:var(--gold);text-transform:uppercase}
+#me{font-size:13px;color:var(--mut);border:1px solid var(--line);border-radius:20px;padding:7px 12px;max-width:45%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#status{font-size:12px;color:var(--mut);margin:4px 0 10px}
+#status::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--mut);margin-right:6px}
+#status.on::before{background:var(--grn)}#status.off{color:#ff8a8a}#status.off::before{background:var(--red)}
+input{width:100%;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;outline:0;font-size:16px}
+input:focus{border-color:var(--gold)}
+.tabs{display:flex;gap:8px;margin-top:10px}
+.tabs button{flex:1;padding:9px 4px;border-radius:10px;background:var(--card);border:1px solid var(--line);font-size:13px;font-weight:600}
+.tabs button.sel{background:var(--gold);border-color:var(--gold);color:#111}
+main{padding:12px 14px}
+.card{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--grn);border-radius:14px;padding:12px;margin-bottom:10px}
+.card.up{border-left-color:var(--ora)}.card.order,.card.out{border-left-color:var(--red)}
+.head{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.name{font-weight:700;font-size:17px;text-align:left;overflow-wrap:anywhere;min-width:0;flex:1}
+.name small{color:var(--gold);font-weight:400;margin-left:6px}
+.badge{font-size:11px;font-weight:700;padding:4px 8px;border-radius:6px;background:var(--grn);white-space:nowrap}
+.up .badge{background:var(--ora);color:#111}.order .badge,.out .badge{background:var(--red)}
+.qty{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin-top:10px}
+.box{background:#101012;border-radius:10px;padding:8px 3px;text-align:center;min-width:0}
+.box label{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.08em}
+.step{display:flex;align-items:center;justify-content:space-between;margin-top:4px}
+.step b{font-size:26px;font-variant-numeric:tabular-nums}
+.step b.long{font-size:18px}
+.step button{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);font-size:22px;background:var(--card);flex:none}
+.step button:active{background:var(--gold);color:#111}
+.move{width:100%;margin-top:10px;padding:12px;border-radius:10px;background:var(--gold);color:#111;font-weight:700}
+.meta{font-size:11px;color:var(--mut);margin-top:8px}
+.empty{text-align:center;color:var(--mut);padding:50px 20px}
+#add{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(18px + env(safe-area-inset-bottom));background:var(--red);padding:15px 26px;border-radius:30px;font-weight:700;box-shadow:0 8px 24px #000c;white-space:nowrap;z-index:6}
+dialog{margin:auto;width:min(92vw,420px);max-height:90vh;overflow:auto;background:var(--card);color:var(--txt);border:1px solid var(--gold);border-radius:18px;padding:20px}
+dialog::backdrop{background:#000c}
+dialog h2{font-size:18px;color:var(--gold);margin-bottom:8px;overflow-wrap:anywhere}
+dialog p{color:var(--mut);font-size:14px}
+.field{display:block;margin-top:12px;font-size:13px;color:var(--mut)}
+.field input{margin-top:5px;color:var(--txt)}
+.err{color:#ff8a8a;font-size:14px;min-height:20px;margin-top:8px}
+.actions{display:flex;gap:10px;margin-top:6px}
+.actions button{flex:1;padding:13px;border-radius:10px;border:1px solid var(--line);font-weight:700}
+.actions .ok{background:var(--gold);border-color:var(--gold);color:#111}
+.danger{width:100%;margin-top:14px;padding:11px;color:#ff8a8a;font-size:14px}
+#toast{position:fixed;left:14px;right:14px;bottom:calc(86px + env(safe-area-inset-bottom));margin:auto;max-width:420px;background:#f4f2ec;color:#111;padding:12px 14px;border-radius:10px;text-align:center;font-weight:600;z-index:10}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="top"><h1>Stock</h1><button id="me" type="button">Mon prénom</button></div>
+  <div id="status" role="status">Connexion…</div>
+  <input id="search" type="search" placeholder="Chercher un produit" aria-label="Chercher un produit" autocomplete="off">
+  <nav class="tabs" role="tablist">
+    <button type="button" data-f="all" class="sel" role="tab" aria-selected="true">Tout</button>
+    <button type="button" data-f="up" role="tab" aria-selected="false">À remonter</button>
+    <button type="button" data-f="order" role="tab" aria-selected="false">À commander</button>
+  </nav>
+</div></header>
+<main class="wrap" id="list"><div class="empty">Chargement…</div></main>
+<button id="add" type="button" hidden>＋ Ajouter un produit</button>
+<div id="toast" role="alert" hidden></div>
+<dialog id="dlg"></dialog>
+<noscript>Activez JavaScript pour utiliser le stock.</noscript>
+<script>
+"use strict";
+const API="https://xbskshuyijnlppiduvco.supabase.co/rest/v1/rpc/";
+const KEY="sb_publishable__6G7Dc2BivO4wOnAyMsQZg_SXHnfT-I";
+const $=s=>document.querySelector(s);
+const store={get(k){try{return localStorage.getItem(k)||""}catch(e){return""}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const normCode=s=>String(s||"").trim().toLowerCase();
+const fromHash=()=>new URLSearchParams(location.hash.slice(1)).get("e")||"";
+let code=normCode(fromHash()||store.get("stock_code"));
+let user=store.get("stock_user");
+let items=[],filter="all",loaded=false,version=0,pending=0,loading=false,dirty=false,lastHtml="",toastTimer;
+const busy=new Set();
+
+/* ---------- Actualisation automatique ---------- */
+let pollTimer=null,refreshSoonTimer=null,backoff=0,lastOk=true;
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const fmtDate=s=>{const d=new Date(s);return isNaN(d.getTime())?"date inconnue":d.toLocaleString("fr-FR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"})};
+
+function state(p){
+  if(p.shop>p.minimum)return["ok","OK"];
+  if(p.reserve>0)return["up","À REMONTER"];
+  return p.shop>0?["order","À COMMANDER"]:["out","RUPTURE"];
+}
+function message(e){
+  const m=e&&e.message||"";
+  if(m.includes("CODE_INVALIDE"))return"Code équipe incorrect.";
+  if(m.includes("stock_products_name_key"))return"Ce produit existe déjà.";
+  if(m.includes("RESERVE_INSUFFISANTE"))return"Pas assez en réserve. Le stock a été actualisé.";
+  if(m.includes("INTROUVABLE"))return"Ce produit a été supprimé.";
+  if(m.includes("LIMITE"))return"Nombre maximum de produits atteint.";
+  if(m.includes("_check"))return"Valeur non autorisée.";
+  return"Pas de réseau ou serveur indisponible. Vérifiez le chiffre avant de recommencer.";
+}
+async function rpc(fn,args){
+  const ctl=new AbortController(),t=setTimeout(()=>ctl.abort(),10000);
+  try{
+    const r=await fetch(API+fn,{method:"POST",signal:ctl.signal,cache:"no-store",headers:{apikey:KEY,"Content-Type":"application/json"},body:JSON.stringify({p_code:code,...args})});
+    const text=await r.text(),data=text?JSON.parse(text):null;
+    if(!r.ok)throw new Error(data&&data.message||"HTTP "+r.status);
+    return data;
+  }finally{clearTimeout(t)}
+}
+function setStatus(ok){
+  const s=$("#status");s.className=ok?"on":"off";
+  s.textContent=ok?"En direct":"Hors connexion : les chiffres peuvent être anciens";
+}
+function toast(t){const el=$("#toast");el.textContent=t;el.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.hidden=true,4000)}
+
+function refreshSoon(delay){clearTimeout(refreshSoonTimer);refreshSoonTimer=setTimeout(()=>refresh(),delay??150)}
+function schedulePoll(delay){
+  clearTimeout(pollTimer);
+  if(!code||document.hidden)return;
+  const ms=delay??Math.min(3000*Math.pow(1.6,backoff),30000);
+  pollTimer=setTimeout(runPoll,ms);
+}
+async function runPoll(){
+  const d=$("#dlg");
+  if(d.open&&d.dataset.kind==="code")return; /* reprise après saisie du code */
+  await refresh();
+  backoff=lastOk?0:Math.min(backoff+1,4);
+  schedulePoll();
+}
+
+async function refresh(){
+  if(!code){askCode();return}
+  if(loading){dirty=true;return}
+  if(pending){dirty=true;setTimeout(refresh,300);return}
+  loading=true;dirty=false;const v=version,used=code;
+  try{
+    const data=await rpc("stock_list",{});
+    if(v===version&&used===code){items=data;loaded=true;store.set("stock_code",code);$("#add").hidden=false;render()}
+    setStatus(true);lastOk=true;
+    if(!user&&!$("#dlg").open)askName();
+  }catch(e){
+    lastOk=false;
+    if(used!==code)return;
+    if(e.message.includes("CODE_INVALIDE")){
+      loaded=false;items=[];$("#add").hidden=true;setStatus(false);render();
+      askCode("Code équipe incorrect.");
+    }else{
+      setStatus(false);
+      if(!loaded){$("#list").innerHTML='<div class="empty">Impossible de charger le stock.<br>Nouvel essai automatique…</div>';lastHtml=""}
+    }
+  }finally{
+    loading=false;
+    if(dirty){dirty=false;refresh()}
+  }
+}
+
+function render(){
+  const q=norm($("#search").value.trim());
+  const count=k=>items.filter(p=>match(p,k)).length;
+  document.querySelectorAll(".tabs button").forEach(b=>{
+    const k=b.dataset.f,label={all:"Tout",up:"À remonter",order:"À commander"}[k];
+    b.textContent=loaded?label+" ("+count(k)+")":label;
+  });
+  const rows=items.filter(p=>match(p,filter)&&norm(p.name).includes(q)).sort((a,b)=>a.name.localeCompare(b.name,"fr"));
+  let html=rows.map(card).join("");
+  if(!loaded)html="";
+  else if(!items.length)html='<div class="empty">Aucun produit pour le moment.<br>Appuyez sur « Ajouter un produit ».</div>';
+  else if(!rows.length)html='<div class="empty">Rien à afficher ici.</div>';
+  if(html!==lastHtml){$("#list").innerHTML=html;lastHtml=html}
+}
+function match(p,k){const s=state(p)[0];return k==="all"||(k==="up"?s==="up":s==="order"||s==="out")}
+function card(p){
+  const[cls,label]=state(p),off=busy.has(p.id)?" disabled":"";
+  const box=(field,title,n)=>`<div class="box"><label>${title}</label><div class="step">
+<button type="button" data-a="adj" data-field="${field}" data-d="-1" aria-label="Retirer 1, ${title}"${n<1?" disabled":off}>−</button><b${n>999?' class="long"':""}>${n}</b>
+<button type="button" data-a="adj" data-field="${field}" data-d="1" aria-label="Ajouter 1, ${title}"${off}>+</button></div></div>`;
+  return`<article class="card ${cls}" data-id="${esc(p.id)}">
+<div class="head"><button type="button" class="name" data-a="edit">${esc(p.name)}<small aria-hidden="true">✎</small></button><span class="badge">${label}</span></div>
+<div class="qty">${box("shop","Magasin",p.shop)}${box("reserve","Réserve",p.reserve)}</div>
+${p.reserve>0?`<button type="button" class="move" data-a="move"${off}>⬆ Remonter en magasin</button>`:""}
+<div class="meta">Mini ${p.minimum} · ${esc(p.updated_by||"?")} · ${fmtDate(p.updated_at)}</div></article>`;
+}
+function apply(row){
+  const i=items.findIndex(p=>p.id===row.id);
+  if(i<0)items.push(row);else if(row.updated_at>=items[i].updated_at)items[i]=row;
+}
+async function mutate(fn,args){
+  version++;pending++;
+  try{
+    const row=await rpc(fn,args);
+    if(row)apply(row);else items=items.filter(p=>p.id!==args.p_id);
+    setStatus(true);lastOk=true;
+  }finally{pending--;version++;render()}
+}
+async function adjust(id,field,delta){
+  if(busy.has(id))return;
+  busy.add(id);render();
+  try{await mutate("stock_adjust",{p_id:id,p_field:field,p_delta:delta,p_user:user})}
+  catch(e){toast(message(e))}
+  finally{busy.delete(id);render();refreshSoon(50)}
+}
+
+/* ---------- Fenêtres ---------- */
+function openDialog(kind,title,body,okLabel,onOk,cancellable=true){
+  const d=$("#dlg");if(d.open)d.close();
+  d.dataset.kind=kind;d.dataset.locked=cancellable?"":"1";
+  d.innerHTML=`<form novalidate><h2>${esc(title)}</h2>${body}<div class="err" role="alert"></div><div class="actions">${cancellable?'<button type="button" data-x>Annuler</button>':""}<button type="submit" class="ok">${okLabel}</button></div></form>`;
+  const form=d.querySelector("form"),ok=form.querySelector(".ok");
+  const x=form.querySelector("[data-x]");if(x)x.onclick=()=>d.close();
+  form.onsubmit=async ev=>{
+    ev.preventDefault();if(ok.disabled)return;
+    ok.disabled=true;form.querySelector(".err").textContent="";
+    try{await onOk(form);if(form.isConnected)d.close()}
+    catch(e){form.querySelector(".err").textContent=e.local?e.message:message(e);ok.disabled=false}
+  };
+  d.showModal();
+  return form;
+}
+const fail=t=>{const e=new Error(t);e.local=true;throw e};
+const field=(name,label,value,num)=>`<label class="field">${label}<input name="${name}" value="${esc(value)}" ${num?'type="text" inputmode="numeric" maxlength="5"':'type="text" maxlength="60"'} autocomplete="off"></label>`;
+function number(form,name){
+  const v=form.elements[name].value.trim();
+  if(!/^\d{1,5}$/.test(v))fail("Entrez des nombres entiers (0 ou plus).");
+  return Number(v);
+}
+function askName(){
+  openDialog("name","Votre prénom",'<p>Il s\'affiche à côté de vos modifications.</p>'+field("n","Prénom",user,false),"Valider",f=>{
+    const n=f.elements.n.value.trim().slice(0,30);if(!n)fail("Écrivez votre prénom.");
+    user=n;store.set("stock_user",n);$("#me").textContent=n;
+  },!!user);
+}
+function askCode(error){
+  const d=$("#dlg");if(d.open&&d.dataset.kind==="code")return;
+  const f=openDialog("code","Code équipe",'<p>Ouvrez le lien complet envoyé à l\'équipe, ou saisissez le code.</p>'+field("c","Code","",false),"Entrer",async form=>{
+    const c=normCode(form.elements.c.value);if(!c)fail("Saisissez le code.");
+    const previous=code;code=c;
+    try{items=await rpc("stock_list",{})}catch(e){code=previous;setStatus(false);throw e}
+    loaded=true;version++;store.set("stock_code",c);history.replaceState(null,"","#e="+encodeURIComponent(c));
+    $("#add").hidden=false;setStatus(true);lastOk=true;render();schedulePoll(50);
+    if(!user)setTimeout(askName,0);
+  },false);
+  if(error)f.querySelector(".err").textContent=error;
+}
+function addProduct(){
+  openDialog("add","Nouveau produit",field("name","Nom du produit","",false)+field("shop","Quantité en magasin","0",true)+field("reserve","Quantité en réserve","0",true)+field("min","Mini magasin (alerte à partir de)","2",true),"Ajouter",async f=>{
+    const name=f.elements.name.value.trim();if(!name)fail("Écrivez le nom du produit.");
+    await mutate("stock_add",{p_name:name,p_shop:number(f,"shop"),p_reserve:number(f,"reserve"),p_min:number(f,"min"),p_user:user});
+    $("#search").value="";filter="all";selectTab();render();refreshSoon(50);
+  });
+}
+function editProduct(p){
+  const f=openDialog("edit","Modifier le produit",field("name","Nom du produit",p.name,false)+field("shop","Quantité en magasin",p.shop,true)+field("reserve","Quantité en réserve",p.reserve,true)+field("min","Mini magasin (alerte à partir de)",p.minimum,true)+'<button type="button" class="danger">Supprimer ce produit</button>',"Enregistrer",async form=>{
+    const name=form.elements.name.value.trim();if(!name)fail("Écrivez le nom du produit.");
+    const shop=number(form,"shop"),reserve=number(form,"reserve"),min=number(form,"min");
+    await mutate("stock_edit",{p_id:p.id,p_name:name===p.name?null:name,p_shop:shop===p.shop?null:shop,p_reserve:reserve===p.reserve?null:reserve,p_min:min===p.minimum?null:min,p_user:user});
+    refreshSoon(50);
+  });
+  const del=f.querySelector(".danger");let armed=false;
+  del.onclick=async()=>{
+    if(!armed){armed=true;del.textContent="Appuyez encore pour supprimer définitivement";return}
+    del.disabled=true;
+    try{await mutate("stock_delete",{p_id:p.id});if(f.isConnected)$("#dlg").close();refreshSoon(50)}
+    catch(e){f.querySelector(".err").textContent=message(e);del.disabled=false}
+  };
+}
+function moveProduct(p){
+  openDialog("move","Remonter : "+p.name,`<p>${p.reserve} disponible(s) en réserve.</p>`+field("q","Quantité remontée","1",true),"Confirmer",async f=>{
+    const q=number(f,"q");
+    if(q<1||q>p.reserve)fail("Choisissez entre 1 et "+p.reserve+".");
+    try{await mutate("stock_transfer",{p_id:p.id,p_qty:q,p_user:user});refreshSoon(50)}
+    catch(e){refreshSoon(50);throw e}
+  });
+}
+function selectTab(){
+  document.querySelectorAll(".tabs button").forEach(b=>{
+    const sel=b.dataset.f===filter;
+    b.classList.toggle("sel",sel);
+    b.setAttribute("aria-selected",sel?"true":"false");
+  });
+}
+
+$("#list").addEventListener("click",e=>{
+  const b=e.target.closest("button[data-a]");if(!b||b.disabled)return;
+  const p=items.find(x=>x.id===b.closest(".card").dataset.id);if(!p)return;
+  if(b.dataset.a==="adj")adjust(p.id,b.dataset.field,Number(b.dataset.d));
+  else if(b.dataset.a==="move")moveProduct(p);
+  else editProduct(p);
+});
+document.querySelector(".tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b){filter=b.dataset.f;selectTab();render()}});
+$("#search").addEventListener("input",render);
+$("#add").addEventListener("click",addProduct);
+$("#me").addEventListener("click",askName);
+$("#dlg").addEventListener("cancel",e=>{if($("#dlg").dataset.locked)e.preventDefault()});
+$("#dlg").addEventListener("close",()=>{const d=$("#dlg");if(!d.open&&!loaded&&d.dataset.kind==="code")askCode()});
+addEventListener("hashchange",()=>{const c=normCode(fromHash());if(c&&c!==code){code=c;loaded=false;items=[];version++;if($("#dlg").open)$("#dlg").close();render();refresh();schedulePoll(50)}});
+document.addEventListener("visibilitychange",()=>{
+  if(!document.hidden){refresh();schedulePoll(50)}
+  else{clearTimeout(pollTimer);clearTimeout(refreshSoonTimer)}
+});
+addEventListener("online",()=>{backoff=0;refresh();schedulePoll(50)});
+addEventListener("offline",()=>setStatus(false));
+
+if(code&&!fromHash())history.replaceState(null,"","#e="+encodeURIComponent(code));
+if(user)$("#me").textContent=user;
+selectTab();
+refresh().then(()=>schedulePoll(50));
+</script>
+</body>
+</html>
